@@ -1,16 +1,16 @@
 {
   "app": "NPStudio",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "mandatory": true,
-  "published_at": "2026-12-23T21:09:49Z",
-  "filename": "NPStudio-Setup-v1.0.7.exe",
-  "download_url": "https://github.com/Begov/npstudio-update/raw/main/NPStudio-Setup-v1.0.7.exe",
-  "size_bytes": 25621387,
-  "sha256": "8737a3845c6da02ee07d6ebd3d2db0b30585e7d46043bb7916ffc4d87da39e5a",
+  "published_at": "2026-12-23T22:23:58Z",
+  "filename": "NPStudio-Setup-v1.0.8.exe",
+  "download_url": "https://github.com/Begov/npstudio-update/raw/main/NPStudio-Setup-v1.0.8.exe",
+  "size_bytes": 25652403,
+  "sha256": "f73b7ed7ed835275d399fdf7102fc53eb28b0e19494cd36e04de98daf027a344",
   "notes": [
-    "Оставшиеся лимиты Codex (5-часовой и недельный) в Студии и Настройках",
-    "Отдельный блок Инфографики с ползунком, выбором провайдера, модели и стиля",
-    "Моушн-графика на базе Codex CLI + Remotion с выбором модели Codex и установкой Remotion в 1 клик",
-    "Единый блок Состав видео (баланс 100%) со связанными ползунками пропорций перед запуском"
+    "Перегенерация готовых кадров (простая и с уточнением) и повторная сборка видео",
+    "Автосохранение параметров Студии и пресеты",
+    "Параллельная генерация инфографики и моушн-графики (Remotion)",
+    "Фирменные модальные окна, аккуратные стрелки списков и исправление проверки Remotion"
   ]
 }
