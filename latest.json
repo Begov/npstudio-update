@@ -1,14 +1,13 @@
 {
   "app": "NPStudio",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "mandatory": true,
-  "published_at": "2026-12-22T20:59:02Z",
-  "filename": "NPStudio-Setup-v1.0.4.exe",
-  "download_url": "https://github.com/Begov/npstudio-update/raw/main/NPStudio-Setup-v1.0.4.exe",
-  "size_bytes": 25649444,
-  "sha256": "166e15be8c891b1f1c580f2e51b7ae6ddcf7e2f25737f2bcef3953876c84dcea",
+  "published_at": "2026-12-23T19:54:19Z",
+  "filename": "NPStudio-Setup-v1.0.5.exe",
+  "download_url": "https://github.com/Begov/npstudio-update/raw/main/NPStudio-Setup-v1.0.5.exe",
+  "size_bytes": 25599819,
+  "sha256": "1cad86f7b0ef1033c0a628295a738dc0ab1ac735aabeebb6304c80466e46595d",
   "notes": [
-    "Системная тема Windows по умолчанию (переключатель Система / Светлая / Тёмная)",
-    "Система обязательных автообновлений через GitHub с сохранением всех настроек и проектов"
+    "Новый минималистичный логотип и десктопная иконка NPStudio (монограмма N-Play)"
   ]
 }

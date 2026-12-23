@@ -1,10 +1,9 @@
 # NPStudio Updates
 
-- **Latest version:** `v1.0.4`
-- **Published (UTC):** `2026-12-22T20:59:02Z`
-- **Installer:** `NPStudio-Setup-v1.0.4.exe` (24.46 MB)
-- **SHA-256:** `166e15be8c891b1f1c580f2e51b7ae6ddcf7e2f25737f2bcef3953876c84dcea`
+- **Latest version:** `v1.0.5`
+- **Published (UTC):** `2026-12-23T19:54:19Z`
+- **Installer:** `NPStudio-Setup-v1.0.5.exe` (24.41 MB)
+- **SHA-256:** `1cad86f7b0ef1033c0a628295a738dc0ab1ac735aabeebb6304c80466e46595d`
 
 ## Release Notes
-- Системная тема Windows по умолчанию (переключатель Система / Светлая / Тёмная)
-- Система обязательных автообновлений через GitHub с сохранением всех настроек и проектов
+- Новый минималистичный логотип и десктопная иконка NPStudio (монограмма N-Play)
